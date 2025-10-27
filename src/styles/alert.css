@@ -1,0 +1,46 @@
+* {
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+}
+.alert {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: auto;
+  width: 400px;
+  height: 150px;
+  margin-top: 330px;
+  border: 2px solid black;
+  border-radius: 30px;
+  text-align: center;
+}
+.alert h1 button {
+  display: flex;
+  align-items: center;
+}
+.alert button {
+  padding: 12px 20px;
+  background-color: crimson;
+  border: none;
+  color: white;
+  font-weight: 500;
+  border-radius: 10px;
+  display: flex;
+  font-size: 17px;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+.showalert {
+  padding: 12px 20px;
+  background-color: crimson;
+  border: none;
+  color: white;
+  font-weight: 500;
+  border-radius: 10px;
+  text-align: center;
+  display: flex;
+  font-size: 17px;
+  justify-content: center;
+  align-items: center;
+  margin-left: 500px;
+}
